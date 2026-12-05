@@ -1,0 +1,1 @@
+The purpose of this system is to create a booking system for the University's rooms. It will use availability and addition of new rooms to ensure the system will be maintained properly and can accurately book and store bookings for rooms.
